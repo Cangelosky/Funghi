@@ -1,6 +1,6 @@
 {
- "inizio": "2026-12-16 16:53",
- "fine": "2026-12-16 16:54",
+ "inizio": "2026-12-16 23:59",
+ "fine": "2026-12-16 23:59",
  "eseguito_da": "GitHub Actions",
  "telegram": "errore (codice 1)",
  "telegram_output": [
@@ -23,7 +23,7 @@
   "Temperature da stazioni SIAS: 11222 valori",
   "Suolo dai modelli: 12 punti",
   "Acqua nel terreno (oggi): {'castagneto_piccolo': 98, 'castagneto_esteso': 98, 'lago': 98, 'poggio_sfrancesco': 98, 'ficuzza_cappella': 83, 'ficuzza_grotta': 75, 'cozzo_molle': 73, 'san_giorgio': 95, 'piano_torre': 98, 'carcara': 98, 'casena_mongerrati': 98, 'pioppeto': 98}",
-  "ok 2026-12-16T15:54Z",
+  "ok 2026-12-16T22:59Z",
   "diario: oggi già salvato",
   "verifica previsioni: 14 zone",
   "Segnalazioni: giorni radar letti 4",
