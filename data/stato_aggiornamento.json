@@ -1,6 +1,6 @@
 {
- "inizio": "2026-12-22 13:31",
- "fine": "2026-12-22 13:32",
+ "inizio": "2026-12-22 22:21",
+ "fine": "2026-12-22 22:22",
  "eseguito_da": "GitHub Actions",
  "telegram": "errore (codice 1)",
  "telegram_output": [
@@ -19,13 +19,13 @@
   "Pioggia migliore: {'castagneto_piccolo': {'r': 221, 's': 263, 'c': 10, '-': 0}, 'castagneto_esteso': {'r': 221, 's': 263, 'c': 10, '-': 0}}",
   "Fattore radar (ultimo): {'castagneto_piccolo': 1.33, 'castagneto_esteso': 1.33, 'lago': 1.33, 'poggio_sfrancesco': 1.38, 'ficuzza_cappella': 1.14, 'ficuzza_grotta': 1.14, 'cozzo_molle': 1.14, 'san_giorgio': 1.02, 'piano_torre': 1.02, 'carcara': 1.04, 'casena_mongerrati': 1.02, 'pioppeto': 1.33}",
   "POWER ok 12",
-  "Temperature Protezione Civile: giorni letti 1",
+  "Temperature Protezione Civile: giorni letti 0",
   "Scarto medio stazione - Protezione Civile: {('Monreale Vigna Api', 'tn'): -0.3, ('Monreale Vigna Api', 'tx'): 1.0, ('Misilmeri', 'tn'): -0.6, ('Misilmeri', 'tx'): 1.4, ('Monreale Bifarera', 'tn'): -0.9, ('Monreale Bifarera', 'tx'): 0.2, ('Palermo', 'tn'): -1.2, ('Palermo', 'tx'): 1.5, ('Mezzojuso', 'tn'): -0.2, ('Mezzojuso', 'tx'): 1.4, ('Corleone', 'tn'): 0.8, ('Corleone', 'tx'): 2.1, ('Lascari', 'tn'): -0.0, ('Lascari', 'tx'): 2.4, ('Castelbuono', 'tn'): 0.2, ('Castelbuono', 'tx'): 1.6, ('Polizzi Generosa', 'tn'): 0.6, ('Polizzi Generosa', 'tx'): 4.0, ('Pettineo', 'tn'): 0.5, ('Pettineo', 'tx'): 1.9, ('Caronia Buzza', 'tn'): 0.9, ('Caronia Buzza', 'tx'): 3.5, ('Caronia Pomiere', 'tn'): 1.3, ('Caronia Pomiere', 'tx'): 2.2}",
   "Temperature da stazioni SIAS: 11366 valori",
   "Suolo dai modelli: 12 punti",
   "Acqua nel terreno (oggi): {'castagneto_piccolo': 99, 'castagneto_esteso': 99, 'lago': 100, 'poggio_sfrancesco': 100, 'ficuzza_cappella': 99, 'ficuzza_grotta': 86, 'cozzo_molle': 83, 'san_giorgio': 99, 'piano_torre': 100, 'carcara': 99, 'casena_mongerrati': 100, 'pioppeto': 100}",
-  "ok 2026-12-22T12:32Z",
-  "diario salvato",
+  "ok 2026-12-22T21:22Z",
+  "diario: oggi già salvato",
   "verifica previsioni: 14 zone",
   "Segnalazioni: meteo aggiornato per 11 segnalazioni"
  ]
