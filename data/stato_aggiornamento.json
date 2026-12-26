@@ -1,6 +1,6 @@
 {
- "inizio": "2026-12-26 12:33",
- "fine": "2026-12-26 12:33",
+ "inizio": "2026-12-26 18:36",
+ "fine": "2026-12-26 18:37",
  "eseguito_da": "GitHub Actions",
  "telegram": "errore (codice 1)",
  "telegram_output": [
@@ -13,9 +13,9 @@
  "meteo": "ok",
  "json_validi": "sì",
  "meteo_output": [
-  "Radar: errore 2026-12-10 '/vsimem/7fad044a-87ce-4e40-9c6c-8e87b7124d8d/7fad044a-87ce-4e40-9c6c-8e87b7124d8d.tif' not recognized as being in a supported file format.",
+  "Radar: errore 2026-12-11 '/vsimem/cee54cd6-d5ec-4eed-ac62-15760c194fb6/cee54cd6-d5ec-4eed-ac62-15760c194fb6.tif' not recognized as being in a supported file format.",
   "Radar: giorni letti 0",
-  "Mappe radar non create: '/vsimem/57503935-a0e6-49af-8fde-e95465a94ec7/57503935-a0e6-49af-8fde-e95465a94ec7.tif' not recognized as being in a supported file format.",
+  "Mappe radar non create: '/vsimem/7f4475d7-b9aa-4805-9e33-abd228783efe/7f4475d7-b9aa-4805-9e33-abd228783efe.tif' not recognized as being in a supported file format.",
   "Pioggia migliore: {'castagneto_piccolo': {'r': 224, 's': 263, 'c': 10, '-': 0}, 'castagneto_esteso': {'r': 224, 's': 263, 'c': 10, '-': 0}}",
   "Fattore radar (ultimo): {'castagneto_piccolo': 1.32, 'castagneto_esteso': 1.33, 'lago': 1.33, 'poggio_sfrancesco': 1.38, 'ficuzza_cappella': 1.12, 'ficuzza_grotta': 1.12, 'cozzo_molle': 1.12, 'san_giorgio': 1.01, 'piano_torre': 1.01, 'carcara': 1.08, 'casena_mongerrati': 1.01, 'pioppeto': 1.33}",
   "POWER ok 12",
@@ -24,8 +24,8 @@
   "Temperature da stazioni SIAS: 11438 valori",
   "Suolo dai modelli: 12 punti",
   "Acqua nel terreno (oggi): {'castagneto_piccolo': 100, 'castagneto_esteso': 100, 'lago': 99, 'poggio_sfrancesco': 99, 'ficuzza_cappella': 100, 'ficuzza_grotta': 95, 'cozzo_molle': 91, 'san_giorgio': 100, 'piano_torre': 100, 'carcara': 100, 'casena_mongerrati': 100, 'pioppeto': 100}",
-  "ok 2026-12-26T11:33Z",
-  "diario salvato",
+  "ok 2026-12-26T17:36Z",
+  "diario: oggi già salvato",
   "verifica previsioni: 14 zone",
   "Segnalazioni: meteo aggiornato per 11 segnalazioni"
  ]
