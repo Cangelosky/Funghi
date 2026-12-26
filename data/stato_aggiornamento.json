@@ -1,6 +1,6 @@
 {
- "inizio": "2026-12-25 19:38",
- "fine": "2026-12-25 19:38",
+ "inizio": "2026-12-26 12:33",
+ "fine": "2026-12-26 12:33",
  "eseguito_da": "GitHub Actions",
  "telegram": "errore (codice 1)",
  "telegram_output": [
@@ -13,19 +13,19 @@
  "meteo": "ok",
  "json_validi": "sì",
  "meteo_output": [
-  "Radar: errore 2026-12-11 '/vsimem/df5d8813-bb21-49cd-951e-a2ffa5d47833/df5d8813-bb21-49cd-951e-a2ffa5d47833.tif' not recognized as being in a supported file format.",
+  "Radar: errore 2026-12-10 '/vsimem/7fad044a-87ce-4e40-9c6c-8e87b7124d8d/7fad044a-87ce-4e40-9c6c-8e87b7124d8d.tif' not recognized as being in a supported file format.",
   "Radar: giorni letti 0",
-  "Mappe radar non create: '/vsimem/d2d194c3-93f3-4c2a-8008-0a8544d5c546/d2d194c3-93f3-4c2a-8008-0a8544d5c546.tif' not recognized as being in a supported file format.",
+  "Mappe radar non create: '/vsimem/57503935-a0e6-49af-8fde-e95465a94ec7/57503935-a0e6-49af-8fde-e95465a94ec7.tif' not recognized as being in a supported file format.",
   "Pioggia migliore: {'castagneto_piccolo': {'r': 224, 's': 263, 'c': 10, '-': 0}, 'castagneto_esteso': {'r': 224, 's': 263, 'c': 10, '-': 0}}",
   "Fattore radar (ultimo): {'castagneto_piccolo': 1.32, 'castagneto_esteso': 1.33, 'lago': 1.33, 'poggio_sfrancesco': 1.38, 'ficuzza_cappella': 1.12, 'ficuzza_grotta': 1.12, 'cozzo_molle': 1.12, 'san_giorgio': 1.01, 'piano_torre': 1.01, 'carcara': 1.08, 'casena_mongerrati': 1.01, 'pioppeto': 1.33}",
   "POWER ok 12",
-  "Temperature Protezione Civile: giorni letti 0",
-  "Scarto medio stazione - Protezione Civile: {('Monreale Vigna Api', 'tn'): -0.3, ('Monreale Vigna Api', 'tx'): 0.9, ('Misilmeri', 'tn'): -0.7, ('Misilmeri', 'tx'): 1.4, ('Monreale Bifarera', 'tn'): -0.9, ('Monreale Bifarera', 'tx'): 0.2, ('Palermo', 'tn'): -1.2, ('Palermo', 'tx'): 1.4, ('Mezzojuso', 'tn'): -0.3, ('Mezzojuso', 'tx'): 1.4, ('Corleone', 'tn'): 0.8, ('Corleone', 'tx'): 2.0, ('Lascari', 'tn'): -0.0, ('Lascari', 'tx'): 2.3, ('Castelbuono', 'tn'): 0.2, ('Castelbuono', 'tx'): 1.6, ('Polizzi Generosa', 'tn'): 0.6, ('Polizzi Generosa', 'tx'): 4.0, ('Pettineo', 'tn'): 0.5, ('Pettineo', 'tx'): 1.9, ('Caronia Buzza', 'tn'): 0.9, ('Caronia Buzza', 'tx'): 3.5, ('Caronia Pomiere', 'tn'): 1.2, ('Caronia Pomiere', 'tx'): 2.1}",
+  "Temperature Protezione Civile: giorni letti 1",
+  "Scarto medio stazione - Protezione Civile: {('Monreale Vigna Api', 'tn'): -0.3, ('Monreale Vigna Api', 'tx'): 0.9, ('Misilmeri', 'tn'): -0.7, ('Misilmeri', 'tx'): 1.4, ('Monreale Bifarera', 'tn'): -0.9, ('Monreale Bifarera', 'tx'): 0.2, ('Palermo', 'tn'): -1.2, ('Palermo', 'tx'): 1.5, ('Mezzojuso', 'tn'): -0.3, ('Mezzojuso', 'tx'): 1.4, ('Corleone', 'tn'): 0.8, ('Corleone', 'tx'): 2.0, ('Lascari', 'tn'): -0.0, ('Lascari', 'tx'): 2.3, ('Castelbuono', 'tn'): 0.2, ('Castelbuono', 'tx'): 1.6, ('Polizzi Generosa', 'tn'): 0.6, ('Polizzi Generosa', 'tx'): 4.0, ('Pettineo', 'tn'): 0.5, ('Pettineo', 'tx'): 1.9, ('Caronia Buzza', 'tn'): 0.9, ('Caronia Buzza', 'tx'): 3.5, ('Caronia Pomiere', 'tn'): 1.2, ('Caronia Pomiere', 'tx'): 2.1}",
   "Temperature da stazioni SIAS: 11438 valori",
   "Suolo dai modelli: 12 punti",
-  "Acqua nel terreno (oggi): {'castagneto_piccolo': 99, 'castagneto_esteso': 99, 'lago': 98, 'poggio_sfrancesco': 98, 'ficuzza_cappella': 99, 'ficuzza_grotta': 93, 'cozzo_molle': 90, 'san_giorgio': 100, 'piano_torre': 100, 'carcara': 100, 'casena_mongerrati': 100, 'pioppeto': 99}",
-  "ok 2026-12-25T18:38Z",
-  "diario: oggi già salvato",
+  "Acqua nel terreno (oggi): {'castagneto_piccolo': 100, 'castagneto_esteso': 100, 'lago': 99, 'poggio_sfrancesco': 99, 'ficuzza_cappella': 100, 'ficuzza_grotta': 95, 'cozzo_molle': 91, 'san_giorgio': 100, 'piano_torre': 100, 'carcara': 100, 'casena_mongerrati': 100, 'pioppeto': 100}",
+  "ok 2026-12-26T11:33Z",
+  "diario salvato",
   "verifica previsioni: 14 zone",
   "Segnalazioni: meteo aggiornato per 11 segnalazioni"
  ]
