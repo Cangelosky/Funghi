@@ -1,6 +1,6 @@
 {
- "inizio": "2026-12-29 01:35",
- "fine": "2026-12-29 01:36",
+ "inizio": "2026-12-29 14:25",
+ "fine": "2026-12-29 14:26",
  "eseguito_da": "GitHub Actions",
  "telegram": "errore (codice 1)",
  "telegram_output": [
@@ -13,9 +13,9 @@
  "meteo": "ok",
  "json_validi": "sì",
  "meteo_output": [
-  "Radar: errore 2026-12-25 '/vsimem/1713b889-7818-4c80-9057-042aa0edeceb/1713b889-7818-4c80-9057-042aa0edeceb.tif' not recognized as being in a supported file format.",
+  "Radar: errore 2026-12-24 '/vsimem/3257c2bb-7b70-4561-a94a-ee66ca13122e/3257c2bb-7b70-4561-a94a-ee66ca13122e.tif' not recognized as being in a supported file format.",
   "Radar: giorni letti 0",
-  "Mappe radar non create: '/vsimem/4e8c3e24-7645-4d42-a024-b6134e7cff03/4e8c3e24-7645-4d42-a024-b6134e7cff03.tif' not recognized as being in a supported file format.",
+  "Mappe radar non create: '/vsimem/c3dfa63c-e95a-4cda-b3bc-d2e3b47b47ee/c3dfa63c-e95a-4cda-b3bc-d2e3b47b47ee.tif' not recognized as being in a supported file format.",
   "Pioggia migliore: {'castagneto_piccolo': {'r': 226, 's': 263, 'c': 10, '-': 0}, 'castagneto_esteso': {'r': 226, 's': 263, 'c': 10, '-': 0}}",
   "Fattore radar (ultimo): {'castagneto_piccolo': 1.32, 'castagneto_esteso': 1.33, 'lago': 1.33, 'poggio_sfrancesco': 1.38, 'ficuzza_cappella': 1.12, 'ficuzza_grotta': 1.12, 'cozzo_molle': 1.12, 'san_giorgio': 1.01, 'piano_torre': 1.01, 'carcara': 1.1, 'casena_mongerrati': 1.01, 'pioppeto': 1.33}",
   "POWER ok 12",
@@ -24,8 +24,8 @@
   "Temperature da stazioni SIAS: 11486 valori",
   "Suolo dai modelli: 12 punti",
   "Acqua nel terreno (oggi): {'castagneto_piccolo': 97, 'castagneto_esteso': 97, 'lago': 97, 'poggio_sfrancesco': 97, 'ficuzza_cappella': 99, 'ficuzza_grotta': 95, 'cozzo_molle': 92, 'san_giorgio': 98, 'piano_torre': 99, 'carcara': 99, 'casena_mongerrati': 99, 'pioppeto': 97}",
-  "ok 2026-12-29T00:35Z",
-  "diario salvato",
+  "ok 2026-12-29T13:26Z",
+  "diario: oggi già salvato",
   "verifica previsioni: 14 zone",
   "Segnalazioni: meteo aggiornato per 11 segnalazioni"
  ]
