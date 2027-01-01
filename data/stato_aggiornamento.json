@@ -1,6 +1,6 @@
 {
- "inizio": "2027-01-01 14:30",
- "fine": "2027-01-01 14:31",
+ "inizio": "2027-01-01 23:04",
+ "fine": "2027-01-01 23:05",
  "eseguito_da": "GitHub Actions",
  "telegram": "errore (codice 1)",
  "telegram_output": [
@@ -19,13 +19,13 @@
   "Pioggia migliore: {'castagneto_piccolo': {'r': 231, 's': 263, 'c': 10, '-': 0}, 'castagneto_esteso': {'r': 231, 's': 263, 'c': 10, '-': 0}}",
   "Fattore radar (ultimo): {'castagneto_piccolo': 1.32, 'castagneto_esteso': 1.33, 'lago': 1.33, 'poggio_sfrancesco': 1.38, 'ficuzza_cappella': 1.12, 'ficuzza_grotta': 1.12, 'cozzo_molle': 1.12, 'san_giorgio': 1.01, 'piano_torre': 1.01, 'carcara': 1.1, 'casena_mongerrati': 1.01, 'pioppeto': 1.33}",
   "POWER ok 12",
-  "Temperature Protezione Civile: giorni letti 1",
+  "Temperature Protezione Civile: giorni letti 0",
   "Scarto medio stazione - Protezione Civile: {('Monreale Vigna Api', 'tn'): -0.1, ('Monreale Vigna Api', 'tx'): 0.8, ('Misilmeri', 'tn'): -0.6, ('Misilmeri', 'tx'): 1.5, ('Monreale Bifarera', 'tn'): -0.8, ('Monreale Bifarera', 'tx'): 0.2, ('Palermo', 'tn'): -1.3, ('Palermo', 'tx'): 1.5, ('Mezzojuso', 'tn'): -0.3, ('Mezzojuso', 'tx'): 1.3, ('Corleone', 'tn'): 0.8, ('Corleone', 'tx'): 2.0, ('Lascari', 'tn'): -0.0, ('Lascari', 'tx'): 2.3, ('Castelbuono', 'tn'): 0.1, ('Castelbuono', 'tx'): 1.6, ('Polizzi Generosa', 'tn'): 0.6, ('Polizzi Generosa', 'tx'): 3.9, ('Pettineo', 'tn'): 0.4, ('Pettineo', 'tx'): 1.9, ('Caronia Buzza', 'tn'): 0.8, ('Caronia Buzza', 'tx'): 3.5, ('Caronia Pomiere', 'tn'): 1.2, ('Caronia Pomiere', 'tx'): 1.9}",
   "Temperature da stazioni SIAS: 11606 valori",
   "Suolo dai modelli: 12 punti",
   "Acqua nel terreno (oggi): {'castagneto_piccolo': 94, 'castagneto_esteso': 93, 'lago': 94, 'poggio_sfrancesco': 94, 'ficuzza_cappella': 95, 'ficuzza_grotta': 92, 'cozzo_molle': 88, 'san_giorgio': 94, 'piano_torre': 95, 'carcara': 95, 'casena_mongerrati': 94, 'pioppeto': 94}",
-  "ok 2027-01-01T13:30Z",
-  "diario salvato",
+  "ok 2027-01-01T22:05Z",
+  "diario: oggi già salvato",
   "verifica previsioni: 14 zone",
   "Segnalazioni: meteo aggiornato per 11 segnalazioni"
  ]
